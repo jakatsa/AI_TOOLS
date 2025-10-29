@@ -1,0 +1,70 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Build and distribution directories
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Pytest cache
+.pytest_cache/
+
+# TensorFlow / Keras checkpoints
+*.h5
+*.ckpt
+checkpoint/
+
+# Notebook output data
+outputs/
+data/
+datasets/
+
+# PDF reports (optional - comment out if you want to keep your report tracked)
+# *.pdf
+
+# Model files (optional)
+models/
+saved_models/
+
+# IDE settings
+.idea/
+
+# Other configs
+*.sqlite3
